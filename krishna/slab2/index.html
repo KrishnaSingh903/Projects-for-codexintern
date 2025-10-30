@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spotify Song Downloader</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Spotify Song Downloader</h1>
+        <input type="url" id="spotifyUrl" placeholder="Paste the Spotify track URL here">
+        <button onclick="downloadSong()">Download</button>
+        <div id="result"></div>
+        <div class="instructions">
+            <h3>How to Use:</h3>
+            <ul>
+                <li>Go to Spotify, select a song, right-click → Share → Copy song link.</li>
+                <li>Paste the link in the field above.</li>
+                <li>Click Download.</li>
+            </ul>
+            <p class="warning">
+                <strong>Note:</strong> Use for demo or non-commercial/personal use. Downloading copyrighted music without permission is illegal.
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
